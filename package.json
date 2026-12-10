@@ -18,21 +18,21 @@
     "verify:resume-gate": "node scripts/check-resume-gate.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.3",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.3.5",
-    "astro-expressive-code": "^0.44.2",
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "astro-expressive-code": "^0.44.4",
     "fast-xml-parser": "^5.11.2",
-    "marked": "^18.1.0",
+    "marked": "^18.4.0",
     "yaml": "^2.9.1"
   },
   "allowScripts": {
     "esbuild": true
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "typescript": "^6.0.3",
-    "vitest": "^5.0.3"
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
